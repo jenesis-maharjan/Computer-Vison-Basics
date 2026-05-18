@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE files
+.vscode/
+.idea/
+
+# Local data (if any)
+watch_dataset/
+input_images/
+output_images/
+
+# Screenshots
+*.jpg
+*.png
